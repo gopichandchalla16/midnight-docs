@@ -617,6 +617,21 @@
         "permanent": true
       },
       {
+        "source": "/next/category/standard-library",
+        "destination": "/compact/standard-library",
+        "permanent": true
+      },
+      {
+        "source": "/next/category/compilation-and-tooling",
+        "destination": "/compact/compilation-and-tooling/compiler-usage",
+        "permanent": true
+      },
+      {
+        "source": "/next/category/reference",
+        "destination": "/compact/reference/compact-reference",
+        "permanent": true
+      },
+      {
         "source": "/next/category/:path*",
         "destination": "/",
         "permanent": true
@@ -1185,21 +1200,6 @@
       {
         "source": "/next/compact",
         "destination": "/compact",
-        "permanent": true
-      },
-      {
-        "source": "/next/category/standard-library",
-        "destination": "/compact/standard-library",
-        "permanent": true
-      },
-      {
-        "source": "/next/category/compilation-and-tooling",
-        "destination": "/compact/compilation-and-tooling/compiler-usage",
-        "permanent": true
-      },
-      {
-        "source": "/next/category/reference",
-        "destination": "/compact/reference/compact-reference",
         "permanent": true
       },
       {
